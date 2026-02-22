@@ -1,3 +1,12 @@
+import Head from "next/head";
+
+<head>
+  <title>David Donald 1 Frontend Developer </title>
+  <meta
+    name="description"
+    content="Frontend Developer skilled in React and Tailwind CSS"
+  />
+</head>;
 export default function Home() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-800 to bg-black text-white px-4 md:px-20 sm:px-6 ">
@@ -132,7 +141,7 @@ export default function Home() {
               </a>
             </span>
           </div>
-          <div className="bg-gray-900  flex flex-col w-full  border-white/10 border-1 rounded-2xl shadow-lg justify-center items-center text-white p-2 sm:w-80">
+          <div className="bg-gray-900  flex flex-col w-full  border-white/10 border-1 rounded-2xl shadow-lg justify-center items-center text-white p-2 sm:w-80n">
             <h3 className="text-lg font-semibold mb-4">Call me</h3>
             <img src="/icons8-phone-48.png" className="w-15" />
             <span className="flex flex-col gap-3 justify-center item-center text-center">
